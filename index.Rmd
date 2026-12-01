@@ -1,7 +1,7 @@
 ---
-title: "<br />GitHub"
+title: "<br /><br />GitHub and co."
 subtitle: "<i>Gérer ses projets git sur le web</i>"
-date: .inst[Décembre 2024]
+date: .inst[Décembre 2026]
 author: <br /><br /><br />Aurélie Siberchicot
 output:
   xaringan::moon_reader:
@@ -22,19 +22,34 @@ output:
 
 
 
+## 
+
+<br />
+<br />
+
+### Pourquoi GitHub and co. en recherche ?
+
+- Partager : rendre son code accessible
+- Collaborer : travailler avec d'autres chercheur·se·s
+- Tracer : conserver l'historique des modifications.
+- Valoriser : rendre son logiciel visible et citable.
+
+
+---
+
+
 ## C'est quoi GitHub ?
 
 <br />
 
-- Service web avec une interface simplifiée pour `git`
-- Outils intégrés : gestion de projet, suivi des tâches, revue de code
-- Hébergement gratuit de projets publics
-- Projets et collaborations illimité·e·s
-
-
 - Société privée, lancée en 2008, rachetée par Microsoft en 2018
-- [100 millions d'utilisateur·trice·s en 2023](https://github.blog/2023-01-25-100-million-developers-and-counting/)
-- [Plus de 500 millions de projets en 2024](https://www.expresscomputer.in/news/github-embraces-developer-choice-with-multi-model-copilot-new-app-tool-github-spark-and-ai-native-developer-experience/118154/)
+- [Actuellement, plus de 225 millions de développeurs et plus de 800 millions de dépôts](https://github.com/about.html?utm_source=chatgpt.com&locale=fr-fr)
+
+
+- Plateforme web collaborative basée sur `git`
+- Outils intégrés : gestion de projet, suivi des tâches (*Issues*), revue de code (*Pull Requests*), automatisation (*GitHub Actions*)
+- Hébergement gratuit et illimité de projets publics et privés
+- Limites sur certaines fonctionnalités et ressources selon l'offre souscrite
 
 <br />
 
@@ -47,12 +62,12 @@ output:
 
 ---
 
-## Les pages projet 
+## Explorer un projet GitHub
 
 L'exemple du projet `ade4` : https://github.com/adeverse/ade4
 
 .center[
-[![:scale 25%](img/logoade4.png)](https://github.com/adeverse/ade4)
+[![:scale 20%](img/logoade4.png)](https://github.com/adeverse/ade4)
 ]
 
 - Dossiers et fichiers contenus dans le projet `git`
@@ -61,20 +76,20 @@ L'exemple du projet `ade4` : https://github.com/adeverse/ade4
 
 ---
 
-## Fonctionnalité `git` : `fork`
+## Collaborer : ***Fork*** & *Pull Request*
 
 .center[
 ![:scale 60.0%](img/github-fork.png)
 ]
 
-- Bouton ![:scale 13.0%](img/github-boutonfork.png) en haut à droite de la page GitHub du projet
-- Copie du projet *forké* dans vos projets GitHub
-- Les modifications que vous apportez n'existent que sur votre `fork` du projet et n'affectent donc pas le projet d'origine.
+- Fork du projet : ![:scale 13.0%](img/github-boutonfork.png) en haut à droite
+- Création d'une copie du projet *forké* dans votre compte GitHub
+- Modifications uniquement sur votre `fork`, n'affectent pas le projet d'origine
 
 
 ---
 
-## Fonctionnalité `git` : pull request (*PR*)
+## Collaborer : *Fork* & ***Pull Request***
 
 .center[
 ![:scale 48.0%](img/github-pullrequest2.png)
@@ -82,59 +97,37 @@ L'exemple du projet `ade4` : https://github.com/adeverse/ade4
 ![:scale 48.0%](img/github-pullrequest.png)
 ]
 
-- Bouton ![:scale 13.0%](img/github-boutonpullrequest.png) dans l'onglet ![:scale 13.0%](img/github-menupullrequest.png) du projet.
-- Envoi d'une modification que vous jugez satisfaisante et pertinente.
-- Sur un projet que vous avez *forké* et donc sur lequel vous n'avez pas les droits.
+- Pull request (**PR**) : ![:scale 13.0%](img/github-boutonpullrequest.png) dans l'onglet ![:scale 13.0%](img/github-menupullrequest.png)
+- Envoi d'une modification que vous jugez satisfaisante et pertinente
+- Sur un projet que vous avez *forké* sur lequel vous n'avez pas les droits
 
 ---
 
-## Fonctionnalité `git` : `merge`
+## Collaborer : *Fork* & ***Pull Request***
 
 [![:scale 65%](img/github-merge2.png)](https://github.com/adeverse/ade4/pull/44)
 &nbsp;
 ![:scale 30%](img/pullrequest-mergebutton.png)
 
-- Les propriétaires du projet décident d'intégrer (ou pas) la modification soumise par PR.
-- L'interface GitHub propose une gestion des conflits de code.
+- Pull request intégrée ou rejetée
+- Tests et gestion des conflits dans l'interface
 
 
-
----
-
-## Un réseau social 
-
-
-.pull-leftt2[
-
-- Créer simplement et gratuitement un compte
-- Accéder à des millions de projets open source
-- Bénéficier d'une visibilité mondiale
-
-
-- Suivre des dévelopeur·se·s (*Follow*) ou des projets (*Watch*, *Star*)
-- Mettre à disposition de la documentation dans un ![:scale 11.0%](img/github-wiki.png) ou une page web (via GitHub pages)
-- Interagir sur le code en commentant les commits ou en postant des ![:scale 17.0%](img/github-issues.png)
-- ![:scale 20.0%](img/github-discussion.png) du projet
-]
-.pull-rightt2[
-.center[[![:scale 85%](img/github-follow.png)](https://github.com/ahasverus)]
-.center[![:scale 85%](img/github-watch.png)]
-]
 
 
 
 ---
 
-## Intégration Continue (CI) avec GitHub Actions
+## Automatisation de tâches
 
-- Automatisation de tâches : tester du code, déployer une page web, *checker* un package, construire des binaires, générer des documents
-- Déclenchement à chaque fois qu'un évènement se produit (*commit* ou *pull request*)
-- Configuration des étapes à exécuter dans un workflow écrit en *yaml* 
+- Intégration continue (*CI*)
+- Tester du code, déployer une page web, *checker* un package, construire des binaires, générer des documents, ...
+- Déclenchement à chaque évènement (*commit* ou *pull request*)
 
 
-- Tout se passe dans GitHub (onglet ![:scale 8%](img/github-workflow.png)).
-- Les workflows sont dans le dossier *.github/workflows*.
-- Gestion très fine de la configuration des machines déployées : choix des OS, des librairies systèmes et de leur version (`latest` ou `devel`)
+- onglet ![:scale 8%](img/github-workflow.png)
+- Workflows décrits en *yaml* dans *.github/workflows*
+- Configuration : choix des OS, des librairies systèmes et de leur version (`latest` ou `devel`), ...
 
 
 .center[
@@ -167,14 +160,30 @@ L'exemple du projet `ade4` : https://github.com/adeverse/ade4
 &nbsp;
 
 ![:scale 22%](img/GitLab_logo.svg.png)
+&nbsp;
+![:scale 22%](img/Bitbucket-Logo-blue.svg.png)
+&nbsp;
+![:scale 22%](img/SourceForge_logo_transparent.svg.png)
+&nbsp;
+
+---
+
+## Alternatives
+
+&nbsp;
+
+![:scale 22%](img/GitLab_logo.svg.png)
 
 &nbsp;
 - Existe depuis 2011
 - L'alternative à GitHub la plus répandue
 - **Open source**
 - Disponible en version *cloud* et en **auto-hébergement** (possibilité de l'installer sur vos propres serveurs)
-- Exemple de l'[instance](https://doc.cc.in2p3.fr/fr/Collaborative-tools/tools/gitlab.html) académique disponible au centre de calcul de l'IN2P3 à Lyon (CC-IN2P3)
 - Recommandé par nos tutelles pour la **recherche académique**
+
+&nbsp;
+- [Catalogue des forges académiques](https://cat.opidor.fr/index.php/Forge_logicielle)
+- Exemple de l'[instance](https://doc.cc.in2p3.fr/fr/Collaborative-tools/tools/gitlab.html) académique disponible au centre de calcul de l'IN2P3 à Lyon (CC-IN2P3)
 
 ---
 
